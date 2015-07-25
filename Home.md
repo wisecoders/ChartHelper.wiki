@@ -4,23 +4,23 @@ This is a example project explaining how we can use MVC Html Helpers to create G
 
 **Usage: **
 
-@model GoogleMapsMVCExtension.Models.ChartModel
-@using GoogleMapsMVCExtension.Helpers;
-@{
+    @model GoogleMapsMVCExtension.Models.ChartModel
+    @using GoogleMapsMVCExtension.Helpers;
+    @{
     Layout = null;
-}
+    }
 
-<!DOCTYPE html>
+    <!DOCTYPE html>
 
-<html>
-<head>
+    <html>
+    <head>
     <meta name="viewport" content="width=device-width" />
     <title>Google Chart MVC Extension Demo</title>
-</head>
-<body>
+    </head>
+    <body>
     <h1>Google Chart MVC Extension Demo</h1>
     @ChartHelper.DrawChart(Model, "PieChart", "divChart")
     <div id="divChart"> 
     </div>
-</body>
-</html>
+    </body>
+    </html>
